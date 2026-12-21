@@ -3442,6 +3442,7 @@
 
 ## others 
 
+- [Z3Prover/z3](https://github.com/Z3Prover/z3) - The Z3 Theorem Prover
 - [Mossab28/duckfight](https://github.com/Mossab28/duckfight) - Murmell canvas “duckfight”
 - [picsoung/duckfight-sumo](https://github.com/picsoung/duckfight-sumo) - DuckFightClub Microduck sumo: local live arena, policy contracts, bundled robot assets, ONNX examples and CPU evaluation
 - [omacom/omarchy](https://github.com/omacom/omarchy) - Beautiful, Modern & Opinionated Linux
@@ -3593,7 +3594,7 @@
 - [logiscape/mcp-sdk-php](https://github.com/logiscape/mcp-sdk-php) - Model Context Protocol SDK for PHP
 - [un/potential](https://github.com/un/potential) - Ai Health coach to live Longer + Sharper + Better; Open Source alternative to Death
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) - Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪
-- [oerdnj/deb.sury.org](https://github.com/oerdnj/deb.sury.org) - Migrated to https://codeberg.org/oerdnj/deb.sury.org
+- [oerdnj/deb.sury.org](https://github.com/oerdnj/deb.sury.org) - Moved to https://gitlab.com/oerdnj/deb.sury.org
 - [staabm/phpunit-github-action-matrix](https://github.com/staabm/phpunit-github-action-matrix) - GitHub Action to parallelize a PHPUnit test suite over multiple GitHub Action jobs.
 - [jj-vcs/jj](https://github.com/jj-vcs/jj) - A Git-compatible VCS that is both simple and powerful
 - [arungpro/adodb](https://github.com/arungpro/adodb) - adodb + php + docker
